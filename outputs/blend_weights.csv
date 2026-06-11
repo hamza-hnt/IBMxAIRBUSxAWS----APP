@@ -1,0 +1,5 @@
+model,weight
+hist_gradient_boosting,0.7868191307422866
+random_forest,0.16435029056434572
+logistic_l2,0.048830578693367765
+extra_trees,0.0

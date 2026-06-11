@@ -7,6 +7,8 @@ Cette documentation consolide les slides, les notes métier, les CSV locaux et l
 1. [problem-framing.md](problem-framing.md) - comprendre le problème Airbus, l'impact MRO/airlines, et l'angle pitch.
 2. [data-guide.md](data-guide.md) - comprendre les fichiers CSV, les clés, les volumes, les valeurs manquantes et la cible officielle.
 3. [modeling-and-action-plan.md](modeling-and-action-plan.md) - exécuter un plan ML priorisé pour sortir une soumission et un pitch solide.
+4. [explications/README.md](explications/README.md) - défendre en détail la démarche du notebook, choix techniques, modèles et résultats.
+5. [pitch-synthetique.md](pitch-synthetique.md) - version courte orientée présentation jury.
 
 Source brute locale:
 
