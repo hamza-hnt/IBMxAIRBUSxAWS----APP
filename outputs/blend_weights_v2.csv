@@ -1,6 +1,0 @@
-model,weight
-histgb_ageaware_v2,0.471621409481369
-rf_ageaware_v2,0.2339852208635616
-extra_ageaware_v2,0.19000816829013434
-logistic_ageaware_v2,0.10438520136493507
-age_curve_v2,0.0
